@@ -10,14 +10,16 @@ const Header = (props: Props) => {
     <Stack
       direction="row"
       spacing={2}
-      justifyContent={"space-between"}
+      justifyContent={"center"}
       alignItems={"center"}
       sx={{
         p: "2rem",
+        position:"fixed",
+        width:"100%",
       }}
     >
       {/* will be used in future */}
-      <Box sx={{ width: "5rem" }} />
+      {/* <Box sx={{ width: "5rem" }} /> */}
 
       {/* center logo */}
       <Box
@@ -41,7 +43,7 @@ const Header = (props: Props) => {
         alignItems={"center"}
       >
         {/* search button */}
-        <Box
+        {/* <Box
           sx={{
             width: "8rem",
             cursor: "pointer",
@@ -49,25 +51,25 @@ const Header = (props: Props) => {
         >
           <Typography sx={{ fontSize: "0.8rem" }}>Search</Typography>
           <Box sx={{ borderBottom: "0.06rem solid black" }} />
-        </Box>
+        </Box> */}
 
         {/* login button */}
-        <Box
+        {/* <Box
           sx={{
             cursor: "pointer",
           }}
         >
           <LoginIcon size={"1.2rem"} />
-        </Box>
+        </Box> */}
 
         {/* cart */}
-        <Box
+        {/* <Box
           sx={{
             cursor: "pointer",
           }}
         >
           <CartIcon size={"1.3rem"} />
-        </Box>
+        </Box> */}
       </Stack>
     </Stack>
   );

@@ -40,6 +40,7 @@ a {
   display: flex;
   flex-direction: column;
   min-height: 100vh;
+  background: url("/background.jpg") center/cover no-repeat;
 }
 
 .layout-main {
@@ -48,26 +49,20 @@ a {
   flex-direction: column;
 }
 
-.background-layer {
+/* .background-layer {
   position: fixed;
   inset: 0;
   z-index: -2;
 
-  /* Your background image */
-  background: url('/backdrop.png') center/cover no-repeat;
+  background: url("/backdrop.png") center/cover no-repeat;
 
-
-  /* Glass distortion (same as card::after) */
   filter: url(#glass-distortion);
   -webkit-filter: url(#glass-distortion);
 
-  /* Backdrop blur layer (same as card::after blur) */
   backdrop-filter: blur(6px);
   -webkit-backdrop-filter: blur(6px);
 
-  /* Tint to match your card look */
   background-color: rgba(255, 255, 255, 0.05);
 
-  /* Needed for Safari */
   isolation: isolate;
-}
+} */
