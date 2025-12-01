@@ -36,7 +36,7 @@ export default function Home() {
           zIndex: 2,
           pl: "0rem",
           pt: "0rem",
-           pointerEvents: "none", 
+          pointerEvents: "none",
         }}
       >
         <MovableObject>
