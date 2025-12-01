@@ -6,6 +6,7 @@ import { Box, Stack, Typography } from "@mui/material";
 import { PiArrowUpRightFill } from "react-icons/pi";
 import { Anton } from "next/font/google";
 import { FiInstagram } from "react-icons/fi";
+import { BsWhatsapp } from "react-icons/bs";
 import { INSTA_HANDLE } from "@/utils/constants";
 
 const anton = Anton({
@@ -25,16 +26,33 @@ const Promotions = () => {
         p: "2rem",
       }}
     >
-      <Box>
-        <IconButton
-          styles={{
-            isBackground: false,
-          }}
-          icon={<FiInstagram style={{ fontSize: "1.5rem", fontWeight: 500 }} />}
-          label={"FOLLOW US"}
-          onClick={() => window.open(INSTA_HANDLE, "_blank")}
-        />
-      </Box>
+      <Stack direction={"row"} gap={"1rem"}>
+        <Box>
+          <IconButton
+            styles={{
+              isBackground: false,
+            }}
+            icon={
+              <FiInstagram style={{ fontSize: "1.5rem", fontWeight: 500 }} />
+            }
+            // label={"FOLLOW US"}
+            onClick={() => window.open(INSTA_HANDLE, "_blank")}
+          />
+        </Box>
+
+        <Box>
+          <IconButton
+            styles={{
+              isBackground: false,
+            }}
+            icon={
+              <BsWhatsapp style={{ fontSize: "1.5rem", fontWeight: 500 }} />
+            }
+            // label={"WHATSAPP"}
+            onClick={() => window.open(INSTA_HANDLE, "_blank")}
+          />
+        </Box>
+      </Stack>
 
       <Stack
         direction={"column"}

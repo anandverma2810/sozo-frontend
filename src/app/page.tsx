@@ -1,6 +1,8 @@
 import { Box, Stack } from "@mui/material";
 import Banner from "@/components/banner";
 import Promotions from "@/components/promotions";
+import Image from "next/image";
+import MovableObject from "@/components/movableObject";
 
 export default function Home() {
   return (
@@ -8,7 +10,7 @@ export default function Home() {
       direction={"column"}
       sx={{
         height: "100vh",
-        position:"relative"
+        position: "relative",
       }}
     >
       {/* Circle */}
@@ -27,6 +29,20 @@ export default function Home() {
         }}
       />
 
+      {/* Moving Image */}
+      <Box
+        sx={{
+          position: "absolute",
+          zIndex: 2,
+          pl: "0rem",
+          pt: "0rem",
+           pointerEvents: "none", 
+        }}
+      >
+        <MovableObject>
+          <Image alt="stand" src="/stand01.png" width={550} height={550} />
+        </MovableObject>
+      </Box>
       <Banner />
       <Promotions />
     </Stack>

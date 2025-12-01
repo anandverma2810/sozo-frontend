@@ -2,6 +2,7 @@ import React from "react";
 import { Box, Stack, Typography } from "@mui/material";
 import { Baskervville_SC } from "next/font/google";
 import { Anton } from "next/font/google";
+import Image from "next/image";
 
 const anton = Anton({
   subsets: ["latin"],
@@ -14,22 +15,21 @@ const baskerVille = Baskervville_SC({
   weight: "400",
   variable: "--font-basker-ville",
 });
-type Props = {};
 
-const Banner = (props: Props) => {
+const Banner = () => {
   return (
     <Stack
       direction="column"
       className={`${baskerVille.variable} ${anton.variable}`}
       sx={{
         flexGrow: 1,
-        height: "calc(100vh - 5rem)", // <-- your header height (adjust)
+        height: "calc(100vh - 5rem)",
         alignItems: "center",
         justifyContent: "center",
         position: "relative",
         width: "100%",
         overflow: "hidden",
-        pt: "7rem",
+        pt: "12rem",
       }}
     >
       {/* COMING */}

@@ -15,7 +15,7 @@ type IconButtonStyles = {
 
 type Props = {
   icon: ReactNode;
-  label: string;
+  label?: string;
   styles?: IconButtonStyles;
   onClick?: React.MouseEventHandler<HTMLDivElement>;
 };
