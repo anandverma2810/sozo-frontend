@@ -38,7 +38,7 @@ const Banner = () => {
           fontSize: "17rem",
           letterSpacing: "5.5rem",
           fontFamily: "var(--font-basker-ville)",
-          lineHeight: 1,
+          lineHeight: 0.8,
           opacity: 0.9,
           textAlign: "center",
         }}
@@ -49,13 +49,15 @@ const Banner = () => {
       {/* SOON */}
       <Typography
         sx={{
-          fontSize: "3rem",
-          fontWeight: "800",
-          letterSpacing: "4rem",
+          fontSize: "1.5rem",
+          fontWeight:"bold",
+          letterSpacing: "3rem",
           fontFamily: "var(--font-basker-ville)",
           lineHeight: 1,
           opacity: 0.9,
-          textAlign: "center",
+          textAlign: "left",
+          alignSelf:"flex-start",
+          px:"1.5rem"
         }}
       >
         SOON

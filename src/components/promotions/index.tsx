@@ -7,7 +7,7 @@ import { PiArrowUpRightFill } from "react-icons/pi";
 import { Anton } from "next/font/google";
 import { FiInstagram } from "react-icons/fi";
 import { BsWhatsapp } from "react-icons/bs";
-import { INSTA_HANDLE } from "@/utils/constants";
+import { INSTA_HANDLE, WHATSAPP_HANDLE } from "@/utils/constants";
 
 const anton = Anton({
   subsets: ["latin"],
@@ -49,7 +49,9 @@ const Promotions = () => {
               <BsWhatsapp style={{ fontSize: "1.5rem", fontWeight: 500 }} />
             }
             // label={"WHATSAPP"}
-            onClick={() => window.open(INSTA_HANDLE, "_blank")}
+            onClick={() => {
+              window.open(WHATSAPP_HANDLE, "_blank");
+            }}
           />
         </Box>
       </Stack>
